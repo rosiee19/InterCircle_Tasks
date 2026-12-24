@@ -48,7 +48,7 @@ Cleaning, date features (month, weekday, quarter), monthly totals with `pct_chan
 ## 📊 Visual insights
 
 ### 📈 Monthly revenue
-![Monthly revenue](images/monthly_revenue.png)
+![Monthly revenue](monthly_revenue.png)
 
 ### 🏷️ Revenue by category
 ![Revenue by category](images/category_revenue.png)
