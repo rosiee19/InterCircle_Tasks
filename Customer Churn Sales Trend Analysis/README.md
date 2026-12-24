@@ -51,13 +51,13 @@ Cleaning, date features (month, weekday, quarter), monthly totals with `pct_chan
 ![Monthly revenue](monthly_revenue.png)
 
 ### 🏷️ Revenue by category
-![Revenue by category](images/category_revenue.png)
+![Revenue by category](category_revenue.png)
 
 ### 🗓️ Month by category
-![Month by category](images/month_category_heatmap.png)
+![Month by category](month_category_heatmap.png)
 
 ### 👥 Customer Pareto curve
-![Customer Pareto curve](images/customer_pareto.png)
+![Customer Pareto curve](customer_pareto.png)
 
 ## 💡 Recommendations
 1. 🎁 **Reward** the top 37 customers with a loyalty programme.
