@@ -71,7 +71,7 @@ As depth grows, train accuracy keeps rising but test accuracy does not. Deep tre
 
 ## ⭐ Feature Importance
 
-<p align="center"><img src="feature_importance.png" width="500" alt="Feature importance"></p>
+<p align="center"><img src="feature_importance(1).png" width="500" alt="Feature importance"></p>
 
 | Feature | Importance |
 |---|---|
