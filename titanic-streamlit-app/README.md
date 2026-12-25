@@ -11,7 +11,7 @@
 
 *InternCircle | Data Science & AI | Project 05*
 
-**🔗 Live App:** _add your Streamlit link here_
+**🔗 Live App:** https://titanic-app-nlqekvvzc3bjhqk3bnhqda.streamlit.app/
 
 </div>
 
